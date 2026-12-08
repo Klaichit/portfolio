@@ -1032,12 +1032,6 @@
       .nav-links { display: flex !important; }
     </style>
   </noscript>
-  <link rel="stylesheet" href="assets/portfolio-modes.css" />
-  <link rel="stylesheet" href="assets/graphic-editorial.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/graphic-landing.css" />
-  <script defer src="assets/graphic-projects.js"></script>
-  <script defer src="assets/portfolio-modes.js"></script>
 <link rel="stylesheet" href="assets/i18n.css" />
 </head>
 <body>
@@ -1048,10 +1042,6 @@
 <!-- ═══ NAV ═══ -->
 <nav id="nav">
   <a href="#hero" class="nav-logo">Klaichit<span>.K</span></a>
-<div class="mode-switch" role="group" aria-label="Portfolio mode">
-  <button type="button" data-portfolio-mode="3d" aria-pressed="true" aria-controls="portfolio-3d">3D / Game</button>
-  <button type="button" data-portfolio-mode="graphic" aria-pressed="false" aria-controls="graphic-portfolio">Graphic / Digital</button>
-</div>
   <button class="nav-toggle" id="nav-toggle" aria-expanded="false"
           aria-controls="nav-links" aria-label="Open menu">
     <span class="nav-toggle-bars"><span></span></span>
@@ -1405,6 +1395,8 @@
 </section>
 
 </div>
+<!-- Graphic portfolio temporarily inactive; existing markup retained for a separate site. -->
+<template id="graphic-portfolio-archive">
 <div id="graphic-portfolio" hidden>
   <section class="graphic-landing" id="graphic-top" aria-label="Graphic and multimedia portfolio">
     <div id="perspective-tunnel-root" hidden></div>
@@ -1442,6 +1434,7 @@
   <div class="viewer-header"><h2 id="viewer-title">Project</h2><button type="button" class="viewer-close" autofocus>Close ✕</button></div>
   <div class="viewer-content"></div>
 </dialog>
+</template>
 <!-- ═══ FOOTER ═══ -->
 <footer id="contact">
   <div class="footer-inner">
