@@ -12,7 +12,7 @@
     :root {
       --bg: #090c12; --bg2: #101520; --bg3: #0d1018;
       --cyan: #7ab8d4; --purple: #9080c0; --pink: #c8dde8;
-      --text: #e8eef4; --muted: #68788a;
+      --text: #e8eef4; --muted: #a0b0c2;
       --font: 'Space Grotesk', sans-serif;
       --mono: 'Space Mono', monospace;
     }
@@ -102,6 +102,10 @@
     }
     .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
 
+    .contribution { margin-top: 1.5rem; padding: 1.2rem 1.4rem; border-left: 2px solid var(--purple); background: var(--bg2); border-radius: 0 8px 8px 0; }
+    .contribution h2 { font-size: .9rem; margin-bottom: .55rem; color: var(--text); }
+    .contribution p { color: var(--muted); line-height: 1.75; font-size: .92rem; }
+
     /* BREAKDOWN */
     .breakdown-wrap {
       max-width: 1100px; margin: 0 auto; padding: 0 3.5rem 6rem;
@@ -186,6 +190,10 @@
             allow="autoplay; fullscreen; picture-in-picture"
             allowfullscreen
             title="Regulus, The Advent VFX"></iframe>
+  </div>
+  <div class="contribution">
+    <h2>My Contribution</h2>
+    <p>All VFX showcased in this video were created by me. My work focused on real-time VFX production in Unity, including particle effects, shader work, effect timing and in-game integration. Other game assets, characters and animations are shown in their gameplay context.</p>
   </div>
 </div>
 
